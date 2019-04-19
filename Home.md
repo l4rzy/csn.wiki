@@ -1,8 +1,8 @@
 ## Welcome to the libcsn wiki!
 `libcsn` is a C library to search and get metadata from [chiasenhac.com](chiasenhac.com), which is a (kinda) popular music sharing site, with good embedded metadata and high quality music (That's their claim, I'm not really sure since I'm no music expert)
 ***
-* [Searching](https://github.com/l4rzy/csn/wiki/Details#searching)
-* [Fetching song and album info](https://github.com/l4rzy/csn/wiki/Details#fetching-song-and-album-info)
+* [Searching](https://github.com/l4rzy/csn/wiki/Home#searching)
+* [Fetching song and album info](https://github.com/l4rzy/csn/wiki/Home#fetching-song-and-album-info)
 ***
 ### Searching
 * Since the new chiasenhac site uses an API to search, returning a data as json format, searching became less painful
