@@ -19,8 +19,8 @@ int csn_free(csn_ctx_t *ctx)
 csn_result_t *csn_search(csn_ctx_t *ctx, const char *str, int options, int limit)
 ```
 > search for anything, in which
- * `ctx` is a pointer to context
- * `str` is your search string
- * `options` is your options, e.g. `SEARCH_SONG | SEARCH_SORT_MOST_LOVED`
- * `limit` is how much entry you want it to return
+> * `ctx` is a pointer to context
+> * `str` is your search string
+> * `options` is your options, e.g. `SEARCH_SONG | SEARCH_SORT_MOST_LOVED`
+> * `limit` is how much entry you want it to return
 
