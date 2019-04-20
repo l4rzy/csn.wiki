@@ -99,6 +99,12 @@ shall return
 ```
 
 ### Fetching song and album info
-Currently there's no such api for that, so we have to crawl from the page, there are 2 options:
-* The new page, which packs all the information in one page, HTTPS enabled, takes longer to load
-* The old page, which splits into several pages, HTTP only, loads faster
+#### Fetching 
+Currently there are 2 sites to fetch:
+* The old site which is old and no HTTP only, loads faster however it might be deleted someday
+* The new site is good to go although its structure could be change in the future
+
+#### Parsing
+* XPATH
+* SAX
+
