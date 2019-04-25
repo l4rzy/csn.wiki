@@ -1,5 +1,5 @@
 chiasenhac.vn provides a set of JSON APIs
-The bellow information lists all the API
+The bellow information lists some of the API
 
 ***
 
