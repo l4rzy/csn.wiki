@@ -22,3 +22,6 @@ URL: `http://old.chiasenhac.vn/api/listen.php?code=csn22052018&return=json&m=[mu
 
 ## Getting category information
 URL: `http://old.chiasenhac.vn/api/category.php?code=csn22052018&return=json&c=[category]`
+
+## Public playlist
+URL: `http://old.chiasenhac.vn/api/playlist.php?playlist_id=3112`
