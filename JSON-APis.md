@@ -1,0 +1,22 @@
+chiasenhac.vn provides a set of JSON APIs
+The bellow information lists all the API
+
+***
+
+(WIP)
+The secret code: `22052018`
+
+## Searching
+URL: `https://chiasenhac.vn/search/real?q=[keyword]&type=json&rows=[limit]&view_all=false`
+
+## Getting hot songs
+URL: `http://old.chiasenhac.vn/api/bxh.php?return=json`
+
+## Homepage contents
+URL: `http://old.chiasenhac.vn/api/home.php?code=csn22052018&return=json`
+
+## Getting song/video information
+URL: `http://old.chiasenhac.vn/api/listen.php?code=csn22052018&return=json&m=[music id]&url=[??]`
+
+## Getting category information
+URL: `http://old.chiasenhac.vn/api/category.php?code=csn22052018&return=json&c=[category]`
