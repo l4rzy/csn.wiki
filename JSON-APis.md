@@ -9,6 +9,8 @@ The secret code: `22052018`
 ## Searching
 URL: `https://chiasenhac.vn/search/real?q=[keyword]&type=json&rows=[limit]&view_all=false`
 
+URL: `http://search.chiasenhac.vn/api/search.php?s=[keyword]&code=csn22052018&per_page=10`
+
 ## Getting hot songs
 URL: `http://old.chiasenhac.vn/api/bxh.php?return=json`
 
