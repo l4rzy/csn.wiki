@@ -24,4 +24,7 @@ URL: `http://old.chiasenhac.vn/api/listen.php?code=csn22052018&return=json&m=[mu
 URL: `http://old.chiasenhac.vn/api/category.php?code=csn22052018&return=json&c=[category]`
 
 ## Public playlist
-URL: `http://old.chiasenhac.vn/api/playlist.php?playlist_id=3112`
+* Getting playlist from playlist id
+`http://old.chiasenhac.vn/api/playlist.php?playlist_id=3112`
+* Getting playlists from user id 
+`http://old.chiasenhac.vn/api/playlist.php?user_id=2300`
